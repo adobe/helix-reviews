@@ -37,7 +37,7 @@
     "mocha": "12.0.3",
     "semantic-release": "25.0.9",
     "semantic-release-slack-bot": "4.0.2",
-    "wrangler": "4.171.1"
+    "wrangler": "4.173.1"
   },
   "dependencies": {
     "cookie": "2.0.2"
